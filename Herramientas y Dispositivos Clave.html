@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramientas y Dispositivos Clave</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8fafc;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #6d28d9; /* Color morado para el título principal */
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .intro {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-left: 5px solid #6d28d9; /* Borde morado para la introducción */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            font-size: 1.1rem;
+        }
+        .image-container {
+            width: 100%;
+            margin-bottom: 35px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 25px;
+        }
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+        .card h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #ddd6fe; /* Línea divisoria en tono morado claro */
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #6d28d9; /* Color morado para los títulos de las tarjetas */
+        }
+        
+        ul {
+            padding-left: 0;
+            list-style: none;
+        }
+        li {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            position: relative;
+        }
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #6d28d9; /* Viñetas acentuadas en morado */
+            font-weight: bold;
+        }
+        strong {
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tecnología Inclusiva</h1>
+    </header>
+
+    <div class="intro">
+        <p>La tecnología inclusiva abarca dispositivos y software diseñados para eliminar barreras, garantizando la autonomía y participación de personas con discapacidad o limitaciones físicas, cognitivas o sensoriales. Estos recursos igualan oportunidades en la educación, el trabajo y la vida diaria.</p>
+        <p>Para comprender cómo funcionan estas innovaciones, se dividen en las siguientes categorías clave:</p>
+    </div>
+
+    <div class="image-container">
+        <img src="https://msftstories.thesourcemediaassets.com/sites/41/2022/05/Adaptive-Accessories-1-1920x1080-1-1024x576.jpg" alt="Accesorios y tecnologías adaptativas para la inclusión digital">
+    </div>
+
+    <main class="grid">
+        <section class="card">
+            <h2>👁️ Discapacidad Visual</h2>
+            <ul>
+                <li><strong>Lectores de pantalla:</strong> Software que convierte a voz la información mostrada en el monitor (ej. JAWS o NVDA).</li>
+                <li><strong>Lupas y amplificadores:</strong> Herramientas (ej. ZoomText) que aumentan el tamaño de las letras hasta 16 veces, modificando contraste y colores.</li>
+                <li><strong>Líneas Braille:</strong> Dispositivos físicos que traducen texto digital en caracteres Braille en tiempo real.</li>
+                <li><strong>Dispositivos de identificación:</strong> Escáneres de colores (ej. Colorino) que describen el entorno mediante audio.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🗣️ Discapacidad Auditiva y del Habla</h2>
+            <ul>
+                <li><strong>Sistemas de Comunicación Aumentativa y Alternativa (CAA):</strong> Aplicaciones (ej. Proloquo2Go) que permiten la comunicación mediante pictogramas y síntesis de voz.</li>
+                <li><strong>Subtitulado automático:</strong> Transcripción en tiempo real de conversaciones y videos, vital para reuniones y aulas.</li>
+                <li><strong>Traductores de Lengua de Señas:</strong> Herramientas de Inteligencia Artificial que interpretan voz a señas y viceversa.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🦾 Discapacidad Motora</h2>
+            <ul>
+                <li><strong>Teclados y ratones adaptados:</strong> Dispositivos con teclas de mayor tamaño, teclados ergonómicos o joysticks, y trackballs para usuarios con control muscular limitado.</li>
+                <li><strong>Sistemas de seguimiento ocular (Eye-tracking):</strong> Cámaras especiales que permiten controlar el cursor del ordenador mediante el movimiento de los ojos.</li>
+                <li><strong>Interruptores (Switches):</strong> Pulsadores externos que facilitan el control de un dispositivo mediante un único movimiento corporal.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🧠 Discapacidad Cognitiva y Neurodivergencia</h2>
+            <ul>
+                <li><strong>Sistemas de anticipación y pictogramas:</strong> Programas que hacen estructuras de rutinas paso a paso para personas con Trastorno del Espectro Autista (TEA).</li>
+                <li><strong>Entornos de gamificación:</strong> Herramientas que mejoran el aprendizaje mediante estímulos visuales, auditivos y táctiles adaptados.</li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+</html>
